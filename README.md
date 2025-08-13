@@ -2,7 +2,7 @@
 
 A React Native Expo app for discovering and managing local events with support for multiple languages and biometric authentication.
 
-## 🚀 Features
+## Features
 
 ### Core Features
 - **Event Search**: Search for events by keyword and city using Ticketmaster Discovery API
@@ -20,7 +20,7 @@ A React Native Expo app for discovering and managing local events with support f
 - **Responsive Design**: Optimized for different screen sizes
 - **Error Handling**: Comprehensive error handling and fallback mechanisms
 
-## 📱 Screenshots
+## Screenshots
 
 The app includes the following screens:
 - **Splash Screen**: App introduction with loading animation
@@ -30,7 +30,7 @@ The app includes the following screens:
 - **Favorites**: Saved events management
 - **Profile**: User settings and preferences
 
-## 🛠️ Setup Instructions
+## Setup Instructions
 
 ### Prerequisites
 - Node.js (v16 or higher)
@@ -78,7 +78,7 @@ To use real event data, you'll need a Ticketmaster API key:
 
 **Note**: The app includes mock data for development and testing when no API key is provided.
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 src/
@@ -112,7 +112,7 @@ src/
     └── storage.ts
 ```
 
-## 🔧 Assumptions Made
+## Assumptions Made
 
 1. **Mock Authentication**: Using mock data for user authentication (demo@example.com / password)
 2. **API Fallback**: App works with mock data when API is unavailable
@@ -120,12 +120,12 @@ src/
 4. **RTL Layout**: Arabic language support with RTL layout (actual Arabic text not implemented)
 5. **Offline Support**: Basic offline functionality with cached data
 
-## 🎯 Demo Credentials
+## Demo Credentials
 
 - **Email**: demo@example.com
 - **Password**: password
 
-## 📦 Dependencies
+## Dependencies
 
 ### Core Dependencies
 - `expo`: React Native development platform
@@ -141,7 +141,7 @@ src/
 - `typescript`: Type safety
 - `@types/react`: React type definitions
 
-## 🚀 Running the App
+## Running the App
 
 ### Development Mode
 ```bash
@@ -160,7 +160,7 @@ npm install -g @expo/eas-cli
 eas build --platform all
 ```
 
-## 🔍 Testing
+## Testing
 
 The app includes comprehensive error handling and fallback mechanisms:
 
@@ -169,14 +169,14 @@ The app includes comprehensive error handling and fallback mechanisms:
 3. **Biometric Failures**: Falls back to password authentication
 4. **Storage Errors**: Handles AsyncStorage failures
 
-## 🌟 Bonus Features Implemented
+## Bonus Features Implemented
 
-- ✅ **Location Display**: Event venue location information with coordinates
-- ✅ **Biometric Login**: Fingerprint/Face ID authentication
-- ✅ **Login & Signup**: Complete authentication flow
-- ✅ **RTL Support**: Arabic language layout support
-- ✅ **Offline Support**: Works with cached data
-- ✅ **Error Handling**: Comprehensive error management
+- **Location Display**: Event venue location information with coordinates
+- **Biometric Login**: Fingerprint/Face ID authentication
+- **Login & Signup**: Complete authentication flow
+- **RTL Support**: Arabic language layout support
+- **Offline Support**: Works with cached data
+- **Error Handling**: Comprehensive error management
 
 ---
 
